@@ -2,7 +2,7 @@
 tags: [운영체제]
 status: 완료
 priority: 1
-복습일: 2026-11-26
+복습일: 2026-12-24
 aliases: ["Mutex", "Semaphore", "뮤텍스", "세마포어"]
 출처: gyoogle
 ---
