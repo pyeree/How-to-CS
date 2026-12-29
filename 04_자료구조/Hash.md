@@ -2,7 +2,7 @@
 tags: [자료구조]
 status: 완료
 priority: 1
-복습일: 2026-12-08
+복습일: 2027-01-05
 aliases: ["해시"]
 출처: gyoogle
 ---
